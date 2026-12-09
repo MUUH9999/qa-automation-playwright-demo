@@ -1,6 +1,6 @@
 ﻿# QA Automation Suite — Playwright + TypeScript
 
-![Playwright CI](https://github.com)
+[![Playwright CI](https://github.com)](https://github.com)
 
 End-to-end UI, cross-viewport (Desktop & Mobile Chrome), and REST API security/financial guardrail automation suite built with **Playwright** and **TypeScript** using the **Page Object Model (POM)**.
 
